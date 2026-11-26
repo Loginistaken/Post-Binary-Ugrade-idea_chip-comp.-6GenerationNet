@@ -1051,3 +1051,4 @@ Its defining question is whether the physical state of a crystal can be both ele
 10. Evaluate power, stability, repeatability, and potential computing applications.
 
 **Recommended first proof of concept:** Demonstrate two distinguishable electronic configurations in a selected 4H-SiC defect, then determine whether controlled gas exposure produces a repeatable change in their laser-excited optical response.
+Eric Lindau thanks Chat GPT AI 
