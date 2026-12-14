@@ -7,7 +7,7 @@ The important point is that these are not three competing computer languages. Th
 The order is functional rather than arbitrary. Before information can be translated into optical states, the information must first have a defined mathematical representation. Before optical processing can be evaluated, the system must define what mathematical operation is intended and what result should be recovered. Optical Hyperdimensional Representation therefore occupies the foundational information layer: it establishes the mathematical objects and relationships that the downstream photonic architecture would attempt to encode, process and reconstruct.
 This does not mean that Optical Hyperdimensional Representation must be developed only for photonics. It can be studied and evaluated as an independent mathematical and software research programme. Its representations can be tested in conventional computing environments before any optical hardware is required. PBUA and EL-40 are proposed downstream applications and physical research directions that give those representations another possible operating environment.
 The complete proposed relationship is:
-**NEUROLESE**
+**Optical Hyperdimensional Representation (**
 Mathematical and machine-native representations
 Embeddings · Hypervectors · Relationships · Binding · Bundling · Permutation
 **NPTI**
