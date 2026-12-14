@@ -1,4 +1,6 @@
-# The physical and mathematical foundation of PBUA + EL-40 + Neurolese
+# The physical and mathematical foundation of PBUA + EL-40 + Optical Hyperdimensional Representation 
+
+
 ## 1. The central idea: representing information in three different domains
 The combined architecture has three fundamentally different kinds of representation. Neurolese represents information mathematically, using numerical vectors and structured relationships. PBUA investigates how selected mathematical representations could be encoded into the physical properties of light, allowing optical components to manipulate them. EL-40 is the proposed coordination and measurement system that monitors those optical operations, evaluates their physical accuracy and manages synchronization and correction.
 The important point is that these are not three competing computer languages. They are different layers of one proposed computing architecture: an information representation layer, a representation-to-photonic translation layer, a physical photonic processing layer and a coordination and control framework.
